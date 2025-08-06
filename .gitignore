@@ -1,0 +1,6 @@
+pycache/
+.pyc
+data/raw/
+models/checkpoints/
+.env
+logs/
